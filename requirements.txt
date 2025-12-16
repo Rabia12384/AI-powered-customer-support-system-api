@@ -1,0 +1,15 @@
+What You Will Build (Final Result)
+
+A REST API that can:
+
+1.Receive customer questions
+
+2.Understand intent using AI (NLP)
+
+3.Answer FAQs automatically
+
+4.Escalate to human support if confidence is low
+
+5.Store chats in a database
+
+6.Be easily connected to a website / chatbot frontend
